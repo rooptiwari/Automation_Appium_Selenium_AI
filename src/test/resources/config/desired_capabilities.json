@@ -1,0 +1,46 @@
+{
+  "android": {
+    "app": "/src/test/resources/app/demo.apk",
+    "url": "http://127.0.0.1:4723",
+    "devices": [
+      {
+        "build": 2,
+        "deviceName": "emulator-5554",
+        "automationName": "UiAutomator2",
+        "noReset": "True",
+        "model": "Pixel 9 Pro",
+
+        "browserName": "Chrome",
+        "os_version": "12.0",
+        "platformName": "Android",
+        "appActivity": "com.swaglabsmobileapp.MainActivity",
+        "appPackage": "com.swaglabsmobileapp"
+      }
+    ]
+  },
+  "ios": {
+    "app": "/src/test/resources/app/Builds/Mobile.ipa",
+    "url": "http://0.0.0.0:4723/wd/hub",
+    "devices": [
+      {
+        "build": 1,
+        "deviceName": "iPhone SE (3rd generation)",
+        "automationName": "XCUITest",
+        "noReset": "True",
+        "iOSResign": "True",
+        "browserName": "Safari",
+        "os_version": "17.0",
+        "uuid": "9E776EBF-07A9-4BF3-8911-D9AFB0879D3C",
+        "bundleId": "com.saucelabs.SwagLabsMobileApp",
+        "platformName": "iOS"
+      }
+    ],
+    "cloudDevices": [
+      {
+        "_comments": "this object is for BrowserStack",
+        "deviceName": "iPhone 16 Pro Max",
+        "os_version": "18.0"
+      }
+    ]
+  }
+}

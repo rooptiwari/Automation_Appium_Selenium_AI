@@ -1,0 +1,76 @@
+{
+  "mobileLoginPage": {
+    "Title": {
+      "locator": "Title",
+      "pomClass": "mobileLoginPage"
+    },
+    "usernameInput": {
+      "locator": "usernameInput",
+      "pomClass": "mobileLoginPage"
+    },
+    "passwordInput": {
+      "locator": "passwordInput",
+      "pomClass": "mobileLoginPage"
+    },
+    "addToCart": {
+      "locator": "addToCart",
+      "pomClass": "mobileLoginPage"
+    },
+    "goToCart": {
+      "locator": "goToCart",
+      "pomClass": "mobileLoginPage"
+    },
+    "checkout": {
+      "locator": "checkout",
+      "pomClass": "mobileLoginPage"
+    },
+    "fName": {
+      "locator": "fName",
+      "pomClass": "mobileLoginPage"
+    },
+    "lName": {
+      "locator": "lName",
+      "pomClass": "mobileLoginPage"
+    },
+    "postalCode": {
+      "locator": "postalCode",
+      "pomClass": "mobileLoginPage"
+    },
+    "clickContinue": {
+      "locator": "clickContinue",
+      "pomClass": "mobileLoginPage"
+    },
+    "clickFinish": {
+      "locator": "clickFinish",
+      "pomClass": "mobileLoginPage"
+    },
+    "loginButton": {
+      "locator": "loginButton",
+      "pomClass": "mobileLoginPage"
+    },
+    "loginButtonError": {
+      "locator": "loginButtonError",
+      "pomClass": "mobileLoginPage"
+    },
+    "signUp": {
+      "locator": "signUp",
+      "pomClass": "mobileLoginPage"
+    },
+    "username": {
+      "locator": "username",
+      "pomClass": "mobileLoginPage"
+    },
+    "nextButton": {
+      "locator": "nextButton",
+      "pomClass": "mobileLoginPage"
+    },
+    "password": {
+      "locator": "password",
+      "pomClass": "mobileLoginPage"
+    },
+    "errormessage": {
+      "locator": "errormessage",
+      "pomClass": "mobileLoginPage"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Given": [
+  ],
+  "When": [
+    "I enter the value {string} into the {string} on the {string}",
+    "I enter the data for the following fields on the {string}",
+    "I click the {string} on the {string}",
+    "I tap the {string} on the {string}",
+    "I tap following elements on the {string}",
+    "I click the following elements on the {string}",
+    "I click the {string} using java script executor on the {string}",
+    "I double click the {string} on the {string}",
+    "I select the {string} option type with value {string} from the {string} dropdown menu on the {string}",
+    "I accept the alert",
+    "I dismiss the alert",
+    "I enter the date as today with {int} days into the {string} on the {string}",
+    "I clear the {string} on {string}",
+    "I hide the keyboard",
+    "I click the element with text {string} on the {string}",
+    "I toggle notifications for the {string} app",
+    "a user waits",
+    "the notification text should be opened",
+    "I click on the notification",
+    "I set the app orientation to {string}",
+    "I set user-set orientation to {string}",
+    "I will kill the app",
+    "I will activate the app",
+    "I press back button on device",
+    "I change the value in the {string} dropdown for {string}  in the {string} and store it in {string}",
+    "I wait for element {string} to be present on the {string}",
+    "I wait element {string} to be visible on the {string}"
+  ],
+  "Then": [
+    "I scroll to the {string} of the page",
+    "I verify that text {string} is displayed in element {string} on class {string}"
+
+  ],
+  "And": [
+    "I click on the calendar date that is {int} days before today"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "inputs": [
+    { "field": "usernameInput", "value": "standard_user" },
+    { "field": "passwordInput", "value": "secret_sauce" },
+    { "field": "web_Title", "value": "Swag Labs" },
+    { "field": "mobile_Title", "value": "PRODUCTS" },
+    { "field": "searchBox", "value": "iPhone 15" }
+  ]
+}

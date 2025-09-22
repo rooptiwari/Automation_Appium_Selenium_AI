@@ -1,0 +1,13 @@
+{
+  "featureName": "User_Login_Feature",
+  "scenarios": [
+    {
+      "title": "User logs in with valid credentials",
+      "steps": {
+          "pomClass": "LoginPage",
+          "locator": "usernameInput",
+          "text": "I enter the value \"standard_user\" into the \"usernameInput\" on the \"LoginPage\""
+        }
+    }
+  ]
+}
